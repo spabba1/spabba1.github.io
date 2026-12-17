@@ -1,8 +1,21 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; worker-src 'self' blob:; script-src 'self'"><title>Live coding | Shiva Builds</title><link rel="stylesheet" href="style.css"><script defer src="studio.js"></script></head><body><header><div class="wrap bar"><a class="logo" href="./">Shiva Builds</a><a href="./#design">System design</a></div></header>
-<main class="wrap tool"><h2>Live coding</h2><p>Edit an example or start from scratch. SQL and JavaScript run in this browser. Export C# to run in VS Code.</p>
-<div class="tabs"><button>SQL</button><button>JavaScript</button><button>C#</button></div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'self'; worker-src 'self' blob:; script-src 'self'">
+<title>Live coding and tests | Shiva Builds</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="studio.css"><script defer src="studio.js"></script></head>
+<body><header><div class="wrap bar"><a class="logo" href="./">Shiva Builds</a><a href="./#design">System design</a></div></header>
+<main class="wrap tool"><div class="heading"><h2>Live coding</h2><button class="btn small" id="focus" aria-pressed="false">Focus mode</button></div>
+<div class="controls"><div class="tabs"><button>TypeScript</button><button>JavaScript</button><button>SQL</button><button>C#</button></div><div class="select"><select id="exercise" aria-label="Exercise"></select></div></div>
+<p id="help"></p>
 <div class="bench"><div class="filebar"><strong id="file"></strong><button id="blank">Clear</button><button id="reset">Reset</button><button id="copyCode">Copy</button><button id="save">Download</button></div><div id="editor"></div>
-<div class="filebar bottom"><button id="run" class="btn primary">Run code</button><span id="keys">Ctrl + Enter</span><a id="fiddle" href="https://dotnetfiddle.net/" target="_blank" rel="noopener" hidden>Open .NET Fiddle</a></div>
+<div class="filebar bottom"><button id="run" class="btn primary" disabled>Run code</button><button class="btn" id="test" disabled>Run tests</button><span id="keys">Ctrl + Enter to run · Ctrl + Shift + Enter to test</span><a id="fiddle" href="https://dotnetfiddle.net/" target="_blank" rel="noopener noreferrer" hidden>Open .NET Fiddle</a></div>
 <div class="result"><b id="label">Output</b><div id="out" aria-live="polite"></div></div></div>
-<details open><summary>Exercise and setup</summary><p id="help"></p></details>
+<details id="tests" open><summary>Unit tests <span id="count"></span></summary>
+<p id="guide"></p><div id="rows"></div><div class="actions"><button class="btn small" id="add">Add test</button><button id="defaults">Restore example tests</button></div></details>
+<details id="advice"><summary>AI practice coach · optional</summary>
+<p>Use this for practice or with an interviewer’s permission. Only include code you can share. Nothing is sent automatically.</p>
+<div class="select"><select id="goal" aria-label="Coaching goal"><option>Give one hint without a solution</option><option>Suggest edge cases without changing my code</option><option>Review time and space complexity</option><option>Explain a failing test without giving the answer</option></select></div>
+<button class="btn small" id="prepare">Preview prompt</button>
+<div id="review" hidden><label>Review or edit the prompt<textarea id="prompt" spellcheck="false"></textarea></label>
+<div class="actions"><button id="ask" class="btn primary" hidden>Ask on this device</button><button class="btn" id="copyPrompt">Copy prompt</button><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT</a></div>
+<p id="aiStatus" role="status"></p><div id="answer"></div></div></details>
+<p class="note">Code and test edits stay in this tab until you reload. Download your work to keep it. Run only code you trust.</p>
 </main></body></html>

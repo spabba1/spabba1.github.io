@@ -12,7 +12,7 @@ function draft(){
 
 I’m applying for the ${v('kind')==='F'?'full-time':'contract'} ${v('role')} position${org}. I bring over 10 years of experience building enterprise applications with C#, SQL Server, and modern web frameworks.
 
-At Corteva, I helped modernize a laboratory application from Angular 9 to 18 and integrated Azure OpenAI through an authorized ASP.NET Core API. My earlier work includes customer-facing insurance claims and clinical order management.
+At Corteva, I build Angular 18 interfaces and ASP.NET Core APIs for research teams. I developed configurable forms and validation checks that help users catch data conflicts earlier. I also helped modernize global ordering applications and integrated Azure OpenAI through a secured .NET API.
 
 I’d welcome a conversation about your engineering priorities and how I could contribute.
 

@@ -1,0 +1,18 @@
+.tool{padding-top:32px}.tool .heading{margin-bottom:22px}.controls{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.controls .tabs,.tool select{margin:0}.tool select{padding:10px 40px 10px 14px;font-size:.94rem}.tool .select:after{top:6px}.tool .select{max-width:100%}
+#help{margin:15px 0 20px;max-width:920px}#keys,.note{font-size:.87rem;color:#aebdd2}
+.cm-editor,.cm-scroller{font-size:1rem;line-height:1.55}.cm-scroller{max-height:62vh}.filebar{padding:12px 20px}.bottom{gap:12px}.bottom button{height:42px}
+.result{padding:16px 22px}#out{margin-top:6px;overflow-wrap:anywhere}.error,#out.error{color:#ffb1af}
+details{margin-top:18px;border:1px solid #263752;border-radius:12px;padding:20px;background:#0e1522}
+details summary{font-size:1rem;margin:0}details p{max-width:none;margin:14px 0 10px}
+#rows{overflow-x:auto}#rows table{width:100%;min-width:685px;font-size:.92rem;margin:0}
+#rows td,#rows th{padding:8px;border:0;border-bottom:1px solid #293952;text-align:left;font-weight:400}
+#rows th{font-weight:700}#rows input{margin:0;padding:9px;min-width:62px;font: .9rem monospace}
+#rows th:nth-child(1){width:22%}#rows th:nth-child(2){width:37%}#rows th:nth-child(3){width:14%}
+#rows td:nth-child(4){max-width:170px;overflow-wrap:anywhere}#rows tr:first-child{background:none}
+#rows td button{font-size:1.2rem;padding:4px 9px}.pass{color:#66e0b4}#count{color:#b3c1d6;margin-left:6px}
+#answer{white-space:pre-wrap;line-height:1.6}#advice .select{max-width:480px;margin-bottom:16px}#review{margin-top:16px}
+.focus header,.focus #advice,.focus .note{display:none}.focus main{width:96%;max-width:1650px;padding-top:12px}
+.focus .bench{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.focus .filebar,.focus #editor{grid-column:1;min-width:0}.focus .result{grid-column:2;grid-row:1/4;min-width:0;border-left:1px solid #34435a}
+.focus #out{max-height:68vh}.focus h2{font-size:1.55rem}.focus .heading{margin-bottom:10px}button:disabled{opacity:.55;cursor:wait}
+@media(max-width:850px){.focus .bench{display:block}.tool .heading{flex-direction:row;align-items:center}.controls .tabs{gap:0}.controls .tabs button{font-size:.83rem;padding:8px}.filebar{padding:12px}.tool h2{font-size:1.55rem}details{padding:14px}.tool .small{padding:0 11px}}

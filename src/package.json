@@ -7,6 +7,13 @@
     "codemirror": "^6.0.2",
     "esbuild": "^0.28.2",
     "fflate": "^0.8.4",
-    "sql.js": "1.17.0"
+    "sql.js": "1.17.0",
+    "typescript": "5.5.4"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "esbuild studio.js --bundle --minify --outfile=../studio.js",
+    "compiler": "node build-compiler.mjs",
+    "test": "node --test examples.test.js"
   }
 }
