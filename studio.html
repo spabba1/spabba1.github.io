@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="connect-src 'none'; worker-src 'self' blob:; script-src 'self'"><title>Live coding | Shiva Builds</title><link rel="stylesheet" href="style.css"><script defer src="studio.js"></script></head><body><header><div class="wrap bar"><a class="logo" href="./">Shiva Builds</a><a href="./#design">System design</a></div></header>
+<main class="wrap tool"><h2>Live coding</h2><p>Edit an example or start from scratch. SQL and JavaScript run in this browser. Export C# to run in VS Code.</p>
+<div class="tabs"><button>SQL</button><button>JavaScript</button><button>C#</button></div>
+<div class="bench"><div class="filebar"><strong id="file"></strong><button id="blank">Clear</button><button id="reset">Reset</button><button id="copyCode">Copy</button><button id="save">Download</button></div><div id="editor"></div>
+<div class="filebar bottom"><button id="run" class="btn primary">Run code</button><span id="keys">Ctrl + Enter</span><a id="fiddle" href="https://dotnetfiddle.net/" target="_blank" rel="noopener" hidden>Open .NET Fiddle</a></div>
+<div class="result"><b id="label">Output</b><div id="out" aria-live="polite"></div></div></div>
+<details open><summary>Exercise and setup</summary><p id="help"></p></details>
+</main></body></html>
