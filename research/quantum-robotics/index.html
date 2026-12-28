@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Emotion-Aware Humanoid Robotics and Quantum Computing (2016) | Shiva Builds</title>
-<meta name="description" content="2016 graduate project exploring classical–quantum workload orchestration for constraint-satisfaction tasks in humanoid robotics.">
+<meta name="description" content="2016 graduate research on emotion-aware humanoid robots, visual motion mimicking, KHR-1 background literature, constraint satisfaction and prospective hybrid quantum planning.">
 <style>
 :root{--navy:#12243c;--teal:#078d9d;--paper:#f4f8fb;--ink:#24384c;--muted:#607589;--line:#d5e4eb}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink)}
@@ -29,18 +29,29 @@ button:focus-visible,a:focus-visible{outline:3px solid #ffc24b;outline-offset:3p
 <div class="eyebrow">Academic research · 2016 · Computer science</div>
 <h1>Emotion-Aware Humanoid Robotics and Quantum Computing</h1>
 <p class="lead">A 2016 graduate research exploration of humanoid emotional expression, camera-based gesture mimicking, and the question of whether selected planning tasks might benefit from quantum optimization.</p>
-<p><span class="pill">Quantum computing</span><span class="pill">Constraint satisfaction</span><span class="pill">Systems architecture</span><span class="pill">Workload orchestration</span></p>
+<p><span class="pill">Emotional humanoid robotics</span><span class="pill">Visual mimicking</span><span class="pill">Finite-state behavior</span><span class="pill">Quantum computing (2016)</span><span class="pill">Constraint satisfaction</span></p>
 <section aria-labelledby="intro"><h2 id="intro">Research overview</h2>
 <p>This 2016 graduate project brought together two research interests: how humanoid robots could produce human-readable expressions through gestures and body movement, and whether some difficult planning tasks could be investigated using quantum methods available at the time. We studied published work on camera-based human-motion mimicking, finite-state robot behavior, servo control, constraints on expressive movement, Grover search, adiabatic quantum computation, and the then-current D-Wave annealing research. The proposed architecture keeps recognition, safety, balance and motor commands on classical hardware and considers a quantum processor only for selected combinatorial subproblems.</p>
 <p>The original 2016 project involved a five-person student presentation under Dr. Noh Jin Park. This is an edited retrospective of those research topics—not a claim that the group built KHR-1 robots, reproduced the prior authors’ experiments, operated a D-Wave device or measured quantum speedup.</p></section>
-<section><h2>View the revised presentation</h2><p><a href="slides.html"><strong>Open the 14-slide research presentation in your browser</strong></a>. The deck explains the architecture, quantum concepts, evaluation plan and sources. Editable Word and PowerPoint versions are available separately.</p></section><section><h2>Emotion-related robotics was a central part of the project</h2>
+<section><h2>View the historically aligned 2016 presentation</h2><p><a href="slides.html"><strong>Open the 14-slide research presentation in your browser</strong></a>. The deck covers emotion-related behavior, published KHR-1 motion mimicking, 2016-era quantum concepts, the proposed hybrid architecture, limitations, and sources. Editable Word and PowerPoint versions are available separately.</p></section><section><h2>Emotion-related robotics was a central part of the project</h2>
 <div class="cards">
 <article class="card"><h3>Observed human gestures</h3><p>Prior KHR-1/Human Body Project research used a webcam, OpenCV and upper-body features such as shoulder and elbow positions to estimate gestures. Accuracy was sensitive to lighting and background conditions.</p></article>
 <article class="card"><h3>Behavior state machine</h3><p>As an illustrative 2016-era design, a state machine can select readable actions such as greeting, attentive head turning, or cautious movement; these are programmed expressions, not proof of emotions.</p></article>
 <article class="card"><h3>Safe robotic movement</h3><p>Joint-angle constraints, balance, collision avoidance and servo limits govern whether an expressive gesture is physically achievable. A quantum method could only be considered for a bounded planning subproblem.</p></article>
 </div><p class="hint">The specific KHR-1 implementation and experiments were published by the Portland State research team in 2007. This 2016 academic project reviewed them; it did not independently reproduce them.</p>
 </section>
-<section><h2>2016 technology landscape</h2><p>Historical foundations available by the study date included affective computing (Picard, 1997), sociable robotics (Breazeal, 2002), Grover search (1996), adiabatic computing (2000), Portland State's KHR-1 work (2007), the D-Wave Orion demonstration (2007), and D-Wave 2X-era quantum annealing (2015). This project does not invoke later quantum frameworks or products as 2016 achievements.</p></section><section><h2>What each part does</h2><div class="cards">
+<section><h2>2016 technology landscape</h2><p>Historical foundations available by the study date included affective computing (Picard, 1997), sociable robotics (Breazeal, 2002), Grover search (1996), adiabatic computing (2000), Portland State's KHR-1 work (2007), the D-Wave Orion demonstration (2007), and D-Wave 2X-era quantum annealing (2015). This project does not invoke later quantum frameworks or products as 2016 achievements.</p></section><section id="emotion"><h2>The emotional humanoid robotics research</h2>
+<p>The emotional-robotics subject is central to the original project. A humanoid can communicate simulated behavioral states—such as greeting, caution, attention, or withdrawal—through gestures, arm motions, posture, speed and orientation. The goal was expressive, understandable human–robot interaction, not proof that a machine has subjective feelings or can reliably read human emotion.</p>
+<div class="cards">
+<article class="card"><h3>Camera and vision</h3><p>The published KHR-1 research used camera-based human upper-body analysis, HBP and OpenCV to estimate shoulder and elbow positions; limitations included lighting, latency and recognition reliability.</p></article>
+<article class="card"><h3>State-machine behavior</h3><p>Finite-state logic can associate an interaction cue with an expressive action such as a wave or cautious posture. Each behavior has candidate movements and clear transition conditions.</p></article>
+<article class="card"><h3>Robot control and safety</h3><p>Servo limits, joint-angle mappings, collision avoidance and balance restrict which expressive actions are feasible. The physical robot controller remains classical.</p></article>
+</div>
+<h3>How emotion connects to quantum research</h3>
+<p>The expression state specifies what the robot wants to communicate; the classical motion planner determines how to perform a safe gesture. If there are many competing candidate sequences and constraints, the selection stage may form a discrete optimization problem that could be considered for quantum-assisted research. This was a proposed direction in 2016, not a completed quantum-controlled robot.</p>
+</section>
+<section><h2>Technology timeline: appropriate to 2016</h2>
+<p>Methods discussed here predate or were available by 2016: affective computing (1997), sociable robots (2002), the previously published KHR-1 camera/servo work (2007), Grover search (1996), adiabatic computation (2000), D-Wave Orion's early demonstration (2007) and the D-Wave 2X quantum annealing generation (2015). This project did not use modern cloud quantum services, contemporary AI agents or post-2016 quantum software.</p></section><section><h2>What each part does</h2><div class="cards">
 <article class="card"><h3>Classical control</h3><p>Ingests sensor data, executes normal APIs and algorithms, handles time-critical operations and checks every proposed action against safety constraints.</p></article>
 <article class="card"><h3>Orchestration</h3><p>Decides whether a bounded combinatorial task has an appropriate formulation and enough time to justify testing a different solver.</p></article>
 <article class="card"><h3>Quantum candidate solver</h3><p>May explore a compatible optimization instance and return samples, which are checked and compared against a classical baseline.</p></article>
@@ -60,9 +71,9 @@ button:focus-visible,a:focus-visible{outline:3px solid #ffc24b;outline-offset:3p
 </div>
 <button id="evaluate" type="button">Evaluate possible backend</button>
 <div id="answer" role="status" aria-live="polite">Choose a workload and evaluate the illustrative decision policy.</div></div></section>
-<section><h2>What the project did—and did not—establish</h2><div class="cards two">
-<div class="card"><h3>Research contributions</h3><p>Conceptual comparison of classical and quantum models; examination of constraint-satisfaction tasks in robotics; a proposed routing and validation architecture; and an evaluation blueprint.</p></div>
-<div class="card"><h3>Not claimed as completed</h3><p>No independent KHR-1 robotic experiment, no demonstrated D-Wave connection, and no measured quantum advantage. Earlier robotic experiments are attributed to their original authors.</p></div>
+<section><h2>Scope and evidence: original student work versus prior literature</h2><div class="cards two">
+<div class="card"><h3>Research contributions</h3><p>A 2016 research synthesis connecting emotional humanoid expression, human motion mimicking, state machines, classical versus quantum computing, constraint-satisfaction tasks and a conceptual routing/validation architecture.</p></div>
+<div class="card"><h3>Not claimed as completed</h3><p>No independently documented student KHR-1 experiment, demonstrated D-Wave connection, or measured quantum advantage. Detailed robot vision, servo and state-machine experiments from the 2007 Portland State paper remain attributed to the original authors.</p></div>
 </div></section>
 <section><h2>Evaluation plan</h2><p>A meaningful study should report end-to-end latency (including encoding, network and queue time), feasibility rate, candidate quality, timeout rate, repeatability, and cost. Quantum results must be compared with competent classical solvers, not only with an intentionally weak baseline.</p></section>
 <section><h2>Historical sources and credits</h2>
@@ -79,7 +90,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #ffc24b;outline-offset:3p
 </ul>
 <p class="hint">2016 presentation team: Satya Venkata Krishna Achana, Harish Harigoppula, Shiva Sai Goud Pabba, Harshith Reddy Kotha, Vijay Vardan Reddy Kaukkutla. Adviser listed in the original slides: Dr. Noh Jin Park.</p>
 </section>
-<footer>Edited academic project retrospective, December 2026 · <a href="../../index.html">Return to developer portfolio</a></footer>
+<footer>2016 academic project · edited retrospective, December 2026 · <a href="../../index.html">Return to developer portfolio</a></footer>
 </main>
 <script>
 document.getElementById('evaluate').addEventListener('click',()=>{
